@@ -1,3 +1,0 @@
-/home/dev/VideoToolboxTest/.theos/obj/debug/VideoToolboxTest:
-(__TEXT,__text) section
-can't create arm llvm disassembler

@@ -1,3 +1,16 @@
+# Theos build directories
 .theos/
+obj/
 packages/
+
+# SDK Archives
+*.sdk.tar.xz
+*.sdk.zip
+
+# Log files
+make_debug.log
+IA-LOG.txt
+disassembly.txt
+
+# Misc
 .DS_Store
